@@ -191,8 +191,8 @@ const Cover: Page = () => (
         lineHeight: 1.7,
       }}
     >
-      <div>第 ____ 組　　系別 ____________　　報告日期 ______ / ____ / ____</div>
-      <div>成員（學號 姓名）________________________________________________</div>
+      <div>第 __8__ 組 報告日期 ___115___ / __12__ / __8__</div>
+      <div>成員： 王賢頎、李鈞盛、林允謙、廖佑展、黃仁佑、陳相宇______________________________________________</div>
     </div>
   </div>
 );
@@ -768,9 +768,7 @@ const Timeline: Page = () => (
         lineHeight: 1.6,
         color: MUTED,
       }}
-    >
-      先講清楚：「法人比新聞早知道」是我們從時間差推出來的，不是直接證據；股價先漲，也可能只是記憶體報價在漲。內部人依法不能拿未公開消息交易。
-    </div>
+    >「法人比新聞早知道」是我們從時間差推出來的，不是直接證據；股價先漲，也可能只是記憶體報價在漲。內部人依法不能拿未公開消息交易。</div>
   </Paper>
 );
 
@@ -849,9 +847,7 @@ const Models: Page = () => (
         買方分不清好壞，只好照平均價付錢。散戶看不出 469 元裡已經算進多少預期。
       </Phase>
     </div>
-    <p style={{ margin: '44px 0 0', fontSize: 28, lineHeight: 1.6, color: MUTED }}>
-      補一句 Grossman & Stiglitz（1980）：取得資訊要花錢，價格不可能完全反映資訊，所以先做功課的人才賺得到。
-    </p>
+    <p style={{ margin: '44px 0 0', fontSize: 28, lineHeight: 1.6, color: MUTED }}>Grossman & Stiglitz（1980）：取得資訊要花錢，價格不可能完全反映資訊，所以先做功課的人才賺得到。</p>
   </Paper>
 );
 
@@ -1667,13 +1663,10 @@ const Refs2: Page = () => (
     </div>
     <div style={{ marginTop: 30, paddingTop: 24, borderTop: '1px solid currentColor', fontSize: 24, lineHeight: 1.6 }}>
       <p style={{ margin: 0 }}>
-        <b>價格與籌碼（查詢日 2026/12/04）</b>　證交所三大法人買賣超日報 twse.com.tw/zh/trading/foreign/t86.html・Goodinfo! 台灣股市資訊網
-        法人買賣張數表 goodinfo.tw/tw/ShowBuySaleChart.asp（資料期間 2026/07/01–2026/08/11）
+        <b>{'價格與籌碼 '}</b>證交所三大法人買賣超日報 twse.com.tw/zh/trading/foreign/t86.html・Goodinfo! 台灣股市資訊網 法人買賣張數表 goodinfo.tw/tw/ShowBuySaleChart.asp（資料期間 2026/07/01–2026/08/11）
       </p>
       <p style={{ margin: '16px 0 0' }}>
-        <b>新聞與營收（查詢日 ____ / ____）</b>　風傳媒 storm.mg/article/11154284、11155290・經濟日報
-        money.udn.com/money/story/5710/9670115、12040/9703887・中央社 cna.com.tw/news/afe/202608060149・鉅亨網
-        news.cnyes.com/news/id/6560727、6561485・聯合新聞網 udn.com/news/story/7251/9673476・理財周刊・優分析・股感・CMoney
+        <b>{'新聞與營收 '}</b>風傳媒 storm.mg/article/11154284、11155290・經濟日報 money.udn.com/money/story/5710/9670115、12040/9703887・中央社 cna.com.tw/news/afe/202608060149・鉅亨網 news.cnyes.com/news/id/6560727、6561485・聯合新聞網 udn.com/news/story/7251/9673476・理財周刊・優分析・股感・CMoney
       </p>
     </div>
   </Paper>
