@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.claude/launch.json
+
+# humanize-ppt CLI output that records local machine paths
+humanize/run/run_manifest.json
+humanize/run/router_plan.json
+humanize/run/commands/
+humanize/run/outputs/qa/final_manifest.json

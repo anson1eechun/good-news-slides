@@ -1,0 +1,789 @@
+[
+  {
+    "slide_id": "S01",
+    "role": "hook",
+    "section": "封面",
+    "title": "好消息見報之後，誰在買、誰在賣？",
+    "message": "用 2026 年 7 月營收公告的三檔股票，看一則好消息從公司走到散戶手上時發生了什麼。",
+    "visible_content": [
+      "經濟學 PBL・資訊不對稱的賽局",
+      "好消息見報之後，誰在買、誰在賣？",
+      "南亞科、華邦電、台積電",
+      "組別與成員（待填）"
+    ],
+    "speaker_intent": "開場，交代題目和三檔股票。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "報紙刊頭：粗細雙線、宋體大標",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S02",
+    "role": "hook",
+    "section": "開場",
+    "title": "是法人把股票倒給你，還是你只是來晚了？",
+    "message": "把聽眾放進 8/05 開盤追價者的位置：469 買進、445 收盤。",
+    "visible_content": [
+      "2026/08/05 09:00 開盤",
+      "前一天南亞科公布 7 月營收年增 719.61%，股價漲停",
+      "你在開盤買進 469 元",
+      "收盤 445 元，−5.1%",
+      "是法人把股票倒給你，還是你只是來晚了？"
+    ],
+    "speaker_intent": "讓聽眾從旁觀者變成當事人，帶出整份報告的問題。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "深色頁，三步揭示：469 → 445 → 問句",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S03",
+    "role": "tension",
+    "section": "調查起點",
+    "title": "我們一開始以為，答案很簡單",
+    "message": "原本假設：散戶追利多 → 法人趁機倒貨 → 散戶被套牢；我們拿資料去驗證。",
+    "visible_content": [
+      "散戶追利多 → 法人趁機倒貨 → 散戶被套牢",
+      "查三檔股票 7/30–8/11 的股價與三大法人買賣超",
+      "南亞科（主角）、華邦電（同是記憶體股）、台積電（營收穩定的大型股）",
+      "查完之後，有兩段跟我們想的不一樣"
+    ],
+    "speaker_intent": "把原本的題目講成一個待驗證的假設，埋下『有兩段不一樣』的懸念。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "三段假設鏈",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "三段假設鏈"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "三個方框加箭頭；三個案例標籤",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S04",
+    "role": "context",
+    "section": "一、新聞出來之前",
+    "title": "8/04 的新聞：南亞科 7 月營收大爆發",
+    "message": "新聞上的數字確實驚人：438.68 億、年增 719.61%、月增 49.27%。",
+    "visible_content": [
+      "7 月營收 438.68 億元",
+      "年增 +719.61%",
+      "月增 +49.27%",
+      "1–7 月累計 1,755 億元，年增 660.87%",
+      "公司說明：月增來自合約換約，新合約 7/07 生效",
+      "美系外資：DDR4 第三季合約價 +30%，目標價 580 元"
+    ],
+    "speaker_intent": "先讓聽眾看到新聞版本的故事，下一頁再翻轉。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "三格大數字＋左線引述",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S05",
+    "role": "proof",
+    "section": "一、新聞出來之前",
+    "title": "可是在新聞出來前，股價已經先漲了 33%",
+    "message": "7/30 低點 328 到 8/04 收盤 436，公告前已漲 32.9%；8/05 開 469、收 445。",
+    "visible_content": [
+      "南亞科 7/30–8/11 價格路徑",
+      "公告前（7/30 → 8/04）+32.9%",
+      "8/05 開盤 469、收盤 445",
+      "8/10 漲停 502",
+      "公告後到 8/11 再漲 12.2%"
+    ],
+    "speaker_intent": "用一張圖翻轉上一頁：新聞出來時，價格早就動了。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "南亞科價格路徑折線圖，標出公告日與 8/05 開收盤",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "南亞科價格路徑折線圖，標出公告日與 8/05 開收盤"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "SVG 折線圖，公告前區塊淡紅底",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S06",
+    "role": "method",
+    "section": "一、新聞出來之前",
+    "title": "股價在意的是：比大家猜的好多少",
+    "message": "股價反應 ≈ 實際 − 預期；8/04 的公告比較像對答案。",
+    "visible_content": [
+      "股價反應 ≈ 實際公布的數字 − 大家原本的預期",
+      "Fama（1970）效率市場",
+      "Ball & Brown（1968）",
+      "所以 8/04 的公告比較像對答案"
+    ],
+    "speaker_intent": "給上一頁的現象一個理論解釋。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "報紙橫線夾住的公式＋兩條引用",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S07",
+    "role": "proof",
+    "section": "一、新聞出來之前",
+    "title": "同樣先漲一大段，華邦電隔天卻又多漲 8%",
+    "message": "三檔比較：南亞科隔天輸大盤 0.82%，華邦電贏 8.2%，台積電 +0.2%；預期差不是萬用解釋。",
+    "visible_content": [
+      "南亞科：公告前 +32.9%，隔天 +2.06% vs 大盤 +2.88%，−0.82%",
+      "華邦電：公告前 +38.0%，隔天 +9.79% vs +1.59%，+8.20%",
+      "台積電：公告前 −2.27%，隔天 +0.63% vs +0.43%，+0.20%",
+      "8/10 記憶體股一起漲，分不出營收驚喜和族群行情"
+    ],
+    "speaker_intent": "第一次讓資料反駁理論，建立『我們誠實面對資料』的信任。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "超額報酬橫向長條",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "超額報酬橫向長條"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "表格列＋正負長條",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S08",
+    "role": "tension",
+    "section": "二、誰先知道",
+    "title": "股價比新聞早了 33%。那，是誰比新聞早？",
+    "message": "轉場：從『價格先動』走到『誰先知道』。",
+    "visible_content": [
+      "二、誰先知道",
+      "股價比新聞早了 33%。",
+      "那，是誰比新聞早？"
+    ],
+    "speaker_intent": "換段落，讓聽眾喘口氣並接住下一個問題。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "深色轉場頁",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S09",
+    "role": "method",
+    "section": "二、誰先知道",
+    "title": "同一個消息，四種人在不同時間知道",
+    "message": "公司 7/07 → 法人 7/30–8/04 → 分析師 8/04 前後 → 散戶 8/05 早上；法人先知道是推論。",
+    "visible_content": [
+      "7/07 公司：新合約生效",
+      "7/30–8/04 法人：股價先漲 32.9%，8/04 法人買超 26,361 張",
+      "8/04 前後 券商分析師：目標價 580",
+      "8/05 09:00 散戶：開盤 469 買進",
+      "『法人先知道』是推論，不是直接證據"
+    ],
+    "speaker_intent": "把資訊不對稱講成一條時間線，並主動標出推論的界線。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "四站時間線，標出公告分界",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "四站時間線，標出公告分界"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "橫向時間軸四站，散戶站標紅",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S10",
+    "role": "method",
+    "section": "二、誰先知道",
+    "title": "三個賽局模型，剛好對上時間線的三段",
+    "message": "公告前＝Kyle 知情交易；公告時＝Spence、Crawford–Sobel 訊號與廉價溝通；公告後＝Akerlof 逆選擇。",
+    "visible_content": [
+      "公告前：知情交易 Kyle（1985）",
+      "公告時：訊號與廉價溝通 Spence（1973）、Crawford & Sobel（1982）",
+      "公告後：逆選擇 Akerlof（1970）",
+      "Grossman & Stiglitz（1980）：資訊有成本"
+    ],
+    "speaker_intent": "把課堂理論掛到時間線上，取代原版的三張理論卡片。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "箭頭色帶分三段＋三欄說明",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S11",
+    "role": "method",
+    "section": "二、誰先知道",
+    "title": "追價的人，看不到法人手上的牌",
+    "message": "示意支付矩陣：追價結果 +3 到 −5 全看法人；法人續抱機率要 > 5/8 追價才划算；沒有純策略均衡。",
+    "visible_content": [
+      "支付矩陣（示意）：追價／觀望 × 續抱／出貨",
+      "追價：+3 或 −5，取決於法人",
+      "法人續抱機率 > 5/8，追價期望值才 > 0",
+      "這個賽局沒有穩定解"
+    ],
+    "speaker_intent": "用賽局把『看不到對手的牌』具體化，並修正原版錯誤的均衡說法。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "2×2 支付矩陣",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "2×2 支付矩陣"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "左矩陣、右 5/8 大數字",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S12",
+    "role": "proof",
+    "section": "二、誰先知道",
+    "title": "8/05 法人還在買，只是買得少了",
+    "message": "三大法人合計：8/04 +26,361、8/05 +8,149（剩 31%）、8/10 +32,226、8/11 +15,315；只有自營商賣。",
+    "visible_content": [
+      "三大法人合計買超長條圖",
+      "8/05 剩前一天的 31%",
+      "外資 +7,255、投信 +3,917、自營商 −3,023",
+      "8/10 外資又買超 30,510 張，股價漲停"
+    ],
+    "speaker_intent": "第一個被資料推翻的假設：法人倒貨。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "南亞科三大法人合計買超長條",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "南亞科三大法人合計買超長條"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "左長條圖、右 8/05 拆解",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S13",
+    "role": "proof",
+    "section": "二、誰先知道",
+    "title": "華邦電的外資：公告當天賣，公告後買回來",
+    "message": "華邦電外資 8/07 −43,331、之後兩天 +56,916；台積電張數小但金額約 84 億、股價只動 0.63%。",
+    "visible_content": [
+      "華邦電外資：8/07 −43,331、8/10 +19,044、8/11 +37,872",
+      "台積電外資：8/10 +119、8/11 +3,498（約 84 億元）",
+      "我們的解讀：台積電被太多人盯著，營收很難讓人意外"
+    ],
+    "speaker_intent": "用兩檔對照補完籌碼面，提醒張數不等於金額。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "華邦電與台積電外資買賣超，同一比例",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "華邦電與台積電外資買賣超，同一比例"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "左右兩個小圖",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S14",
+    "role": "tension",
+    "section": "三、風險藏在哪",
+    "title": "沒有人倒貨。那追高的風險，到底藏在哪？",
+    "message": "轉場：風險在景氣循環、槓桿、自己的腦袋。",
+    "visible_content": [
+      "三、風險藏在哪",
+      "沒有人倒貨。",
+      "那追高的風險，到底藏在哪？",
+      "景氣循環、槓桿，還有自己的腦袋"
+    ],
+    "speaker_intent": "從『誰騙了你』轉到『風險在哪』。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "深色轉場頁",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S15",
+    "role": "method",
+    "section": "三、風險藏在哪",
+    "title": "年增 720%，有一大半是因為去年太差",
+    "message": "循環股：股價比獲利早一步，獲利創高時本益比看起來最低；年增 719.61% 來自低基期加換約。",
+    "visible_content": [
+      "獲利 E 與股價 P 的循環示意圖",
+      "股價比獲利早一步",
+      "公司說明：低基期加換約，不代表能一直成長",
+      "循環股的低本益比，常常出現在景氣高點"
+    ],
+    "speaker_intent": "讓聽眾知道『營收創高』和『便宜』是兩回事。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "E 與 P 相位差的循環示意圖",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "E 與 P 相位差的循環示意圖"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "雙曲線示意圖",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S16",
+    "role": "method",
+    "section": "三、風險藏在哪",
+    "title": "借六成買股票，跌 22% 就要補錢",
+    "message": "融資六成：股價 −22% 碰到 130% 追繳線，本金 −55%；南亞科個股融資資料缺，只講機制。",
+    "visible_content": [
+      "堆疊長條：借款 60 + 本金 40 / 30 / 18",
+      "維持率 166.7% → 150% → 130%（追繳線）",
+      "股價 −22% → 本金 −55%",
+      "維持率＝股票市值 ÷ 借款；60 × 130%＝78"
+    ],
+    "speaker_intent": "把槓桿的放大效果算給聽眾看，同時標清楚這次沒有個股融資證據。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": true,
+        "kind": "svg-html",
+        "purpose": "融資堆疊長條圖與追繳線",
+        "slot": "inline",
+        "asset_path": null,
+        "prompt_hint": "融資堆疊長條圖與追繳線"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "左堆疊長條、右 −22% → −55%",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S17",
+    "role": "method",
+    "section": "三、風險藏在哪",
+    "title": "看到漲停才進場，跌了又捨不得賣",
+    "message": "追高的三個時刻各對應一組偏誤：從眾／資訊串流、過度自信、損失趨避與處置效應。",
+    "visible_content": [
+      "看到新聞「大家都在買」：從眾、資訊串流",
+      "按下買進「這個我懂」：過度自信",
+      "被套住之後「等回本再賣」：損失趨避、處置效應"
+    ],
+    "speaker_intent": "把五個行為偏誤串成一個人的心路歷程，取代原版五張卡片。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "三欄，每欄一句內心話",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S18",
+    "role": "method",
+    "section": "三、風險藏在哪",
+    "title": "沒有人說謊，好消息還是一路被放大",
+    "message": "公司 → 券商 → 媒體 → 散戶，每一手各有誘因；Black（1986）雜訊。",
+    "visible_content": [
+      "公司：公布創高營收｜股價、募資更順",
+      "券商：目標價 580｜交易量、客戶關係",
+      "媒體：「創高」「漲停」標題｜點擊率",
+      "散戶：看到標題才進場｜用全價買進",
+      "Black（1986）：雜訊"
+    ],
+    "speaker_intent": "把誘因講成一條傳遞鏈，收在散戶付全價。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "四個節點加箭頭，散戶節點反白",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S19",
+    "role": "proof",
+    "section": "四、回頭驗證",
+    "title": "回到 8/05 開盤買進的那個人",
+    "message": "469 買進：8/05 −5.1%、8/06 −2.1%、8/07 −2.6%、8/10 +7.0%、8/11 +4.3%；他付了全價，沒有被套。",
+    "visible_content": [
+      "買進價 469 元",
+      "8/05 445（−5.1%）、8/06 459（−2.1%）、8/07 457（−2.6%）、8/10 502（+7.0%）、8/11 489（+4.3%）",
+      "法人沒有倒貨給他，三個交易日後還賺 7%",
+      "換一個月份、換一檔股票，可能就是另一個結局"
+    ],
+    "speaker_intent": "回收開場的懸念，給出比『被套牢』更精確的答案。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "深色頁，五天收盤格",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S20",
+    "role": "takeaway",
+    "section": "四、回頭驗證",
+    "title": "回頭看我們的假設：三段只站得住一段",
+    "message": "散戶追利多：成立（強）；法人趁機倒貨：資料不支持；散戶被套牢：證據偏弱。",
+    "visible_content": [
+      "散戶追利多：成立｜價格資料，證據強",
+      "法人趁機倒貨：資料不支持｜證交所籌碼",
+      "散戶被套牢：證據偏弱｜三天後 +7.0%、無個股融資資料",
+      "其他發現：隔天法人買盤剩 31%（中強）、南亞科輸大盤 0.82%（中）、華邦電贏大盤 8.2%（中）"
+    ],
+    "speaker_intent": "誠實結算：題目的假設被自己的資料修正，這是報告最有價值的地方。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "三欄假設框，逐一蓋章（分三步）",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S21",
+    "role": "takeaway",
+    "section": "四、回頭驗證",
+    "title": "下次看到利多新聞，下單前先問四件事",
+    "message": "四個問題各附南亞科這次的答案；不要用大家都知道的消息去賭大家還不知道的結果。",
+    "visible_content": [
+      "公告前，股價已經漲了多少？",
+      "公告隔天，法人還在買嗎？",
+      "現在是不是景氣循環的高點？",
+      "如果跌 22%，我撐得住嗎？",
+      "不要用大家都知道的消息，去賭大家還不知道的結果。"
+    ],
+    "speaker_intent": "把分析變成聽眾帶得走的檢查動作。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "四列：編號、問題、南亞科這次",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S22",
+    "role": "takeaway",
+    "section": "四、回頭驗證",
+    "title": "這份報告回答不了的事",
+    "message": "研究限制四點，加一個制度問題留給全班。",
+    "visible_content": [
+      "只看 3 檔、1 個月份，是個案",
+      "沒有分析師共識預期",
+      "沒有南亞科每日融資餘額",
+      "分不開營收驚喜和族群行情",
+      "想問大家：揭露時間是不是讓散戶永遠慢一步？"
+    ],
+    "speaker_intent": "交代限制，並把制度面的反思丟給聽眾，引出 Q&A。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "左限制清單、右深色提問框",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S23",
+    "role": "takeaway",
+    "section": "結尾",
+    "title": "營收回答公司好不好；股價回答這個價錢還划不划算",
+    "message": "一句帶走的話，加一個問自己的問題。",
+    "visible_content": [
+      "營收回答的是：這家公司好不好。",
+      "股價回答的是：這個價錢，現在還划不划算。",
+      "下次看到好消息，先問自己：這件事，我是第幾個知道的？",
+      "謝謝聆聽　歡迎提問"
+    ],
+    "speaker_intent": "收束成一句可以複述的話。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "深色收尾頁",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S24",
+    "role": "context",
+    "section": "參考資料",
+    "title": "參考文獻（APA，依作者排序）",
+    "message": "學術文獻 1/2。",
+    "visible_content": [
+      "Akerlof 1970 … Fama 1970"
+    ],
+    "speaker_intent": "備查，不用唸。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "APA 懸掛縮排",
+    "recommended_renderer": "open-slide"
+  },
+  {
+    "slide_id": "S25",
+    "role": "context",
+    "section": "參考資料",
+    "title": "參考文獻（續）與資料來源",
+    "message": "學術文獻 2/2 與資料來源。",
+    "visible_content": [
+      "Grossman & Stiglitz 1980 … Spence 1973",
+      "價格與籌碼資料來源",
+      "新聞與營收資料來源"
+    ],
+    "speaker_intent": "備查，不用唸。",
+    "media": {
+      "image": {
+        "needed": false,
+        "kind": "none"
+      },
+      "diagram": {
+        "needed": false,
+        "kind": "none"
+      },
+      "video": {
+        "needed": false,
+        "kind": "none"
+      }
+    },
+    "layout_hint": "APA 懸掛縮排＋資料來源",
+    "recommended_renderer": "open-slide"
+  }
+]
