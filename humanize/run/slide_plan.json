@@ -734,10 +734,10 @@
     "slide_id": "S24",
     "role": "context",
     "section": "參考資料",
-    "title": "參考文獻（APA，依作者排序）",
-    "message": "學術文獻 1/2。",
+    "title": "參考資料（依發布日期排序）",
+    "message": "中文新聞來源 1/2。",
     "visible_content": [
-      "Akerlof 1970 … Fama 1970"
+      "經濟日報、風傳媒、鉅亨網、聯合新聞網（8/04–8/06）"
     ],
     "speaker_intent": "備查，不用唸。",
     "media": {
@@ -754,19 +754,18 @@
         "kind": "none"
       }
     },
-    "layout_hint": "APA 懸掛縮排",
+    "layout_hint": "懸掛縮排",
     "recommended_renderer": "open-slide"
   },
   {
     "slide_id": "S25",
     "role": "context",
     "section": "參考資料",
-    "title": "參考文獻（續）與資料來源",
-    "message": "學術文獻 2/2 與資料來源。",
+    "title": "參考資料（續）",
+    "message": "中文新聞來源 2/2 與價格籌碼資料。",
     "visible_content": [
-      "Grossman & Stiglitz 1980 … Spence 1973",
-      "價格與籌碼資料來源",
-      "新聞與營收資料來源"
+      "中央社、風傳媒、理財周刊、CMoney",
+      "證交所、Goodinfo 價格與籌碼資料"
     ],
     "speaker_intent": "備查，不用唸。",
     "media": {
@@ -783,7 +782,7 @@
         "kind": "none"
       }
     },
-    "layout_hint": "APA 懸掛縮排＋資料來源",
+    "layout_hint": "懸掛縮排＋資料來源",
     "recommended_renderer": "open-slide"
   }
 ]

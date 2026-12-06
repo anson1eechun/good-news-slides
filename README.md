@@ -18,7 +18,7 @@ PPTX、PDF 可以從簡報頁右上角的下載選單匯出。
 
 ## 講稿與規劃
 
-`humanize/plan.py` 是每頁規劃和講稿的來源，執行 `python3 humanize/plan.py` 會更新 `humanize/run/` 裡的大綱，並把講稿寫回 `index.tsx`。演講體檢紀錄在 `humanize/run/outputs/qa/presentation-checkup.md`。
+講稿在 `humanize/speech-script.md`，用【第 N 頁】分頁；每頁規劃在 `humanize/plan.py`。改完講稿後執行 `python3 humanize/plan.py`，它會把講稿寫進 `index.tsx` 的備忘稿（簡報者模式看得到），也會更新 `humanize/run/` 裡的大綱。演講體檢紀錄在 `humanize/run/outputs/qa/presentation-checkup.md`。
 
 ## 更新網站
 
