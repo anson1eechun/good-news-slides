@@ -815,7 +815,7 @@ const Models: Page = () => (
     </div>
     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 64, marginTop: 40 }}>
       <Phase model="知情交易" who="Kyle (1985)" onCase="南亞科：新聞出來前，股價先漲 32.9%">
-        知道比較多的人會拆小單，混在一般買賣裡慢慢買，價格就被一路墊高。
+        有些投資人更早接收到產業訊息就會拆小單，混在一般買賣裡慢慢買，價格就被一路墊高。
       </Phase>
       <Phase
         model="訊號與廉價溝通"
@@ -828,10 +828,10 @@ const Models: Page = () => (
           </>
         }
       >
-        營收要經會計查核，是有成本的訊號；目標價、樂觀說法幾乎沒成本，不一定可信。
+        營收公告是公開資訊；目標價格是分析師個人的預測。
       </Phase>
       <Phase model="逆選擇" who="Akerlof (1970)" onCase="散戶：8/05 開盤 469 元，照單全收">
-        買方分不清好壞，只好照平均價付錢。散戶看不出 469 元裡已經算進多少預期。
+        因資訊落差，資訊不足的一方無法判斷當前交易標的真實品質，進而做出不利自身的選擇。
       </Phase>
     </div>
     <p style={{ margin: '44px 0 0', fontSize: 28, lineHeight: 1.6, color: MUTED }}>取得資訊要花錢，價格不可能完全反映資訊，所以先做功課的人才賺得到。</p>
