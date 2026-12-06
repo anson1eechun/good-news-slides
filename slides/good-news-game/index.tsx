@@ -47,60 +47,55 @@ const PageNo = ({ color = MUTED }: { color?: string }) => {
   );
 };
 
-const Masthead = ({ section }: { section?: string }) => (
-  <div
-    style={{
-      position: 'absolute',
-      left: PAD_X,
-      right: PAD_X,
-      top: 48,
-      display: 'flex',
-      justifyContent: 'space-between',
-      alignItems: 'baseline',
-      paddingBottom: 14,
-      borderBottom: '3px solid currentColor',
-      fontSize: 24,
-    }}
-  >
-    <span style={{ ...serif, letterSpacing: '0.06em' }}>好消息見報之後</span>
-    <span style={{ letterSpacing: '0.14em', color: MUTED }}>{section}</span>
-  </div>
-);
-
-const Footer = ({ source }: { source?: ReactNode }) => (
-  <div
-    style={{
-      position: 'absolute',
-      left: PAD_X,
-      right: PAD_X,
-      bottom: 42,
-      display: 'flex',
-      justifyContent: 'space-between',
-      alignItems: 'flex-end',
-      gap: 60,
-      fontSize: 22,
-      lineHeight: 1.45,
-      color: MUTED,
-    }}
-  >
-    <div style={{ maxWidth: 1440 }}>{source}</div>
-    <PageNo />
-  </div>
-);
-
+// Masthead and footer live inside Paper on purpose: open-slide's inline editor
+// traces a text prop back only one component level, so section and source
+// stay editable from each page only while Paper renders them itself.
 const Paper = ({
   section,
   source,
   children,
 }: {
   section?: string;
-  source?: ReactNode;
+  source?: string;
   children: ReactNode;
 }) => (
   <div style={{ ...fill, background: 'var(--osd-bg)', color: 'var(--osd-text)' }}>
-    <Masthead section={section} />
+    <div
+      style={{
+        position: 'absolute',
+        left: PAD_X,
+        right: PAD_X,
+        top: 48,
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'baseline',
+        paddingBottom: 14,
+        borderBottom: '3px solid currentColor',
+        fontSize: 24,
+      }}
+    >
+      <span style={{ ...serif, letterSpacing: '0.06em' }}>好消息見報之後</span>
+      <span style={{ letterSpacing: '0.14em', color: MUTED }}>{section}</span>
+    </div>
     <div style={{ position: 'absolute', left: PAD_X, right: PAD_X, top: 150 }}>{children}</div>
-    <Footer source={source} />
+    <div
+      style={{
+        position: 'absolute',
+        left: PAD_X,
+        right: PAD_X,
+        bottom: 42,
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'flex-end',
+        gap: 60,
+        fontSize: 22,
+        lineHeight: 1.45,
+        color: MUTED,
+      }}
+    >
+      <div style={{ maxWidth: 1440 }}>{source}</div>
+      <PageNo />
+    </div>
   </div>
 );
 
@@ -500,7 +495,7 @@ const Cite = ({ who, children }: { who: string; children: ReactNode }) => (
 );
 
 const Surprise: Page = () => (
-  <Paper section="一、新聞出來之前" source="Fama (1970)；Ball & Brown (1968)">
+  <Paper section="一、新聞出來之前">
     <Title>股價在意的是：比大家猜的好多少</Title>
     <div
       style={{
