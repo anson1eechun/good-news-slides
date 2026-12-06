@@ -806,7 +806,6 @@ const PhaseBar = ({ children, first }: { children: ReactNode; first?: boolean })
 const Models: Page = () => (
   <Paper
     section="二、誰先知道"
-    source="Kyle (1985)；Spence (1973)；Crawford & Sobel (1982)；Akerlof (1970)；Grossman & Stiglitz (1980)"
   >
     <Title>三個賽局模型，剛好對上時間線的三段</Title>
     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 8, marginTop: 56 }}>
@@ -835,7 +834,7 @@ const Models: Page = () => (
         買方分不清好壞，只好照平均價付錢。散戶看不出 469 元裡已經算進多少預期。
       </Phase>
     </div>
-    <p style={{ margin: '44px 0 0', fontSize: 28, lineHeight: 1.6, color: MUTED }}>Grossman & Stiglitz（1980）：取得資訊要花錢，價格不可能完全反映資訊，所以先做功課的人才賺得到。</p>
+    <p style={{ margin: '44px 0 0', fontSize: 28, lineHeight: 1.6, color: MUTED }}>取得資訊要花錢，價格不可能完全反映資訊，所以先做功課的人才賺得到。</p>
   </Paper>
 );
 
@@ -1303,7 +1302,6 @@ const Moment = ({
 const Behavior: Page = () => (
   <Paper
     section="三、風險藏在哪"
-    source="Bikhchandani, Hirshleifer & Welch (1992)；Barber & Odean (2000)；Barber, Lee, Liu & Odean (2009)；Kahneman & Tversky (1979)；Shefrin & Statman (1985)"
   >
     <Title>看到漲停才進場，跌了又捨不得賣</Title>
     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 56, marginTop: 64 }}>
@@ -1357,7 +1355,7 @@ const Actor = ({
 );
 
 const Incentives: Page = () => (
-  <Paper section="三、風險藏在哪" source="Black, F. (1986). Noise. The Journal of Finance, 41(3), 528–543.">
+  <Paper section="三、風險藏在哪">
     <Title>沒有人說謊，好消息還是一路被放大</Title>
     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 70 }}>
       <Actor who="公司" did="公布創高營收" got="股價、募資更順" />
