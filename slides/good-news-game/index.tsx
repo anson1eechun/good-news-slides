@@ -145,16 +145,9 @@ const Cover: Page = () => (
       }}
     >
       <div
-        style={{
-          borderTop: '2px solid currentColor',
-          paddingTop: 22,
-          display: 'flex',
-          justifyContent: 'space-between',
-          fontSize: 28,
-          letterSpacing: '0.12em',
-        }}
+        style={{ borderTop: '2px solid currentColor', paddingTop: 22, display: 'flex', justifyContent: 'space-between', fontSize: 28, letterSpacing: '0.12em', minWidth: '0px', minHeight: '0px', maxWidth: 'none', maxHeight: 'none', flexShrink: '0', flexGrow: '0', flexBasis: 'auto', width: '2632.76px', height: '66px', translate: '-992.76px -17.99px' }}
       >
-        <span>經濟學 PBL</span>
+        <span>{''}</span>
         <span>資訊不對稱的賽局</span>
         <span>2026 年 7 月營收公告個案</span>
       </div>
@@ -507,7 +500,7 @@ const Cite = ({ who, children }: { who: string; children: ReactNode }) => (
 );
 
 const Surprise: Page = () => (
-  <Paper section="一、新聞出來之前" source="Fama (1970)；Ball & Brown (1968)。完整書目見最後兩頁。">
+  <Paper section="一、新聞出來之前" source="Fama (1970)；Ball & Brown (1968)">
     <Title>股價在意的是：比大家猜的好多少</Title>
     <div
       style={{
@@ -1598,41 +1591,37 @@ const Close: Page = () => (
 // ---------- 24–25 參考資料 ----------
 
 const Ref = ({ children }: { children: ReactNode }) => (
-  <p style={{ margin: '0 0 18px', paddingLeft: 48, textIndent: -48, fontSize: 24, lineHeight: 1.5 }}>{children}</p>
+  <p style={{ margin: '0 0 22px', paddingLeft: 56, textIndent: -56, fontSize: 27, lineHeight: 1.5 }}>{children}</p>
+);
+
+const RefGroup = ({ children }: { children: ReactNode }) => (
+  <p style={{ margin: '0 0 14px', fontSize: 24, letterSpacing: '0.12em', color: MUTED }}>{children}</p>
 );
 
 const Refs1: Page = () => (
   <Paper section="參考資料">
-    <Title size={56}>參考文獻（APA，依作者排序）</Title>
+    <Title size={56}>參考資料（依發布日期排序）</Title>
     <div style={{ marginTop: 44 }}>
+      <RefGroup>新聞與營收</RefGroup>
       <Ref>
-        Akerlof, G. A. (1970). The market for “lemons”: Quality uncertainty and the market mechanism.{' '}
-        <i>The Quarterly Journal of Economics, 84</i>(3), 488–500.
+        楊伶雯（2026年8月4日）。南亞科營收/7月438億元 月增49.27%、年增719.61%。經濟日報。
+        money.udn.com/money/story/5710/9670115
       </Ref>
       <Ref>
-        Ball, R., & Brown, P. (1968). An empirical evaluation of accounting income numbers.{' '}
-        <i>Journal of Accounting Research, 6</i>(2), 159–178.
+        張庭維（2026年8月5日）。南亞科業績超好，股價卻開高走低？專家曝「反指標」玄學：股東嚇到出場。風傳媒。
+        storm.mg/article/11154284
       </Ref>
       <Ref>
-        Barber, B. M., & Odean, T. (2000). Trading is hazardous to your wealth. <i>The Journal of Finance, 55</i>(2), 773–806.
+        鉅亨網新聞中心（2026年8月5日）。營收速報 - 鴻海(2317)7月營收9,465.13億元年增率高達54.19％。鉅亨網。
+        news.cnyes.com/news/id/6560727
       </Ref>
       <Ref>
-        Barber, B. M., Lee, Y.-T., Liu, Y.-J., & Odean, T. (2009). Just how much do individual investors lose by trading?{' '}
-        <i>The Review of Financial Studies, 22</i>(2), 609–632.
+        蕭君暉（2026年8月6日）。鴻海7月營收衝上9,465億新高！年增54.19% 本月叩關兆元。聯合新聞網。
+        udn.com/news/story/7251/9673476
       </Ref>
       <Ref>
-        Bikhchandani, S., Hirshleifer, D., & Welch, I. (1992). A theory of fads, fashion, custom, and cultural change as
-        informational cascades. <i>Journal of Political Economy, 100</i>(5), 992–1026.
-      </Ref>
-      <Ref>
-        Black, F. (1986). Noise. <i>The Journal of Finance, 41</i>(3), 528–543.
-      </Ref>
-      <Ref>
-        Crawford, V. P., & Sobel, J. (1982). Strategic information transmission. <i>Econometrica, 50</i>(6), 1431–1451.
-      </Ref>
-      <Ref>
-        Fama, E. F. (1970). Efficient capital markets: A review of theory and empirical work.{' '}
-        <i>The Journal of Finance, 25</i>(2), 383–417.
+        鉅亨網新聞中心（2026年8月6日）。〈台股盤前要聞〉外資第三大買超 股匯雙漲、鴻海月營收逼近兆元、南亞科加碼資本支出。鉅亨網。
+        news.cnyes.com/news/id/6561485
       </Ref>
     </div>
   </Paper>
@@ -1640,34 +1629,30 @@ const Refs1: Page = () => (
 
 const Refs2: Page = () => (
   <Paper section="參考資料">
-    <Title size={56}>參考文獻（續）與資料來源</Title>
+    <Title size={56}>參考資料（續）</Title>
     <div style={{ marginTop: 44 }}>
+      <RefGroup>新聞與營收（續）</RefGroup>
       <Ref>
-        Grossman, S. J., & Stiglitz, J. E. (1980). On the impossibility of informationally efficient markets.{' '}
-        <i>The American Economic Review, 70</i>(3), 393–408.
+        江明晏（2026年8月6日）。台股收跌214點　權值股漲跌互見、雙萬金再現。中央社。cna.com.tw/news/afe/202608060149
       </Ref>
       <Ref>
-        Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk.{' '}
-        <i>Econometrica, 47</i>(2), 263–291.
+        魏鑫陽（2026年8月10日）。台積電7月營收4675億元再創新高！連3月刷新紀錄，第三季再創高期待升溫。風傳媒。
+        storm.mg/article/11155290
       </Ref>
       <Ref>
-        Kyle, A. S. (1985). Continuous auctions and insider trading. <i>Econometrica, 53</i>(6), 1315–1335.
+        蔡武穆（2026年8月20日）。融資浮額洗乾淨了？500億元新錢進台股　緯創、南亞科籌碼出現變化。理財周刊，經濟日報轉載。
+        money.udn.com/money/story/12040/9703887
       </Ref>
       <Ref>
-        Shefrin, H., & Statman, M. (1985). The disposition to sell winners too early and ride losers too long.{' '}
-        <i>The Journal of Finance, 40</i>(3), 777–790.
+        股市爆料同學會（2026年11月17日）。股價往往提前反應利益，這種定價邏輯如何影響 EPS 公布前的走勢？CMoney。
+        cmoney.tw/forum/readmo/e88662eb-5050-4e8f-96cf-74f89f9aa954
       </Ref>
-      <Ref>
-        Spence, M. (1973). Job market signaling. <i>The Quarterly Journal of Economics, 87</i>(3), 355–374.
-      </Ref>
-    </div>
-    <div style={{ marginTop: 30, paddingTop: 24, borderTop: '1px solid currentColor', fontSize: 24, lineHeight: 1.6 }}>
-      <p style={{ margin: 0 }}>
-        <b>{'價格與籌碼 '}</b>證交所三大法人買賣超日報 twse.com.tw/zh/trading/foreign/t86.html・Goodinfo! 台灣股市資訊網 法人買賣張數表 goodinfo.tw/tw/ShowBuySaleChart.asp（資料期間 2026/07/01–2026/08/11）
-      </p>
-      <p style={{ margin: '16px 0 0' }}>
-        <b>{'新聞與營收 '}</b>風傳媒 storm.mg/article/11154284、11155290・經濟日報 money.udn.com/money/story/5710/9670115、12040/9703887・中央社 cna.com.tw/news/afe/202608060149・鉅亨網 news.cnyes.com/news/id/6560727、6561485・聯合新聞網 udn.com/news/story/7251/9673476・理財周刊・優分析・股感・CMoney
-      </p>
+      <div style={{ marginTop: 34, paddingTop: 26, borderTop: '1px solid currentColor' }}>
+        <RefGroup>價格與籌碼（資料期間 2026/07/01–2026/08/11）</RefGroup>
+        <Ref>臺灣證券交易所（無日期）。三大法人買賣超日報。twse.com.tw/zh/trading/foreign/t86.html</Ref>
+        <Ref>Goodinfo! 台灣股市資訊網（無日期）。法人買賣張數表。goodinfo.tw/tw/ShowBuySaleChart.asp</Ref>
+        <Ref>其他參考網站：優分析、股感。</Ref>
+      </div>
     </div>
   </Paper>
 );
